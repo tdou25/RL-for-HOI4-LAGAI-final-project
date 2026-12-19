@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# training output (checkpoints, logs, GIFs)
+runs/
+
+# macOS
+.DS_Store
+
+# map assets the code doesn't read (src/mapdata.py uses only provinces.bmp,
+# rivers.bmp, definition.csv and adjacencies.csv)
+src/map/*.xcf
+src/map/terrain/
+src/map/heightmap*
+src/map/terrain.bmp
+src/map/cities.bmp
+src/map/trees.bmp
+src/map/world_normal.bmp
+
+# rendered games
+*.gif

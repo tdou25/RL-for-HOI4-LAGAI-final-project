@@ -1,0 +1,193 @@
+﻿capital = 6
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	set_technology = {
+		armored_car1 = 1
+	}
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		#set_air_oob = "GER_1936_air_bba"
+		set_technology = {
+			aa_lmg = 1
+			engines_1 = 1
+			engines_2 = 1
+			early_bombs = 1
+			aircraft_construction = 1
+			iw_small_airframe = 1
+			basic_small_airframe = 1
+			iw_medium_airframe = 1
+			basic_medium_airframe = 1
+			basic_large_airframe = 1
+			iw_large_airframe = 1
+			photo_reconnaisance = 1
+			survivability_studies = 1
+			range_improvements = 1
+		}
+	else = {
+		#set_air_oob = "GER_1936_air_legacy"
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+			fighter2 = 1
+			early_bomber = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+			CAS1 = 1
+			naval_bomber1 = 1
+		}
+	}
+}
+
+oob="WEST_STARTING"
+
+add_manpower = 1000000
+
+recruit_character = WST_Lazar_Kaganovich
+recruit_character = WST_J_von_Ribbentrop
+recruit_character = WST_Victor_Perlo
+recruit_character = WST_Henry_Stimson
+recruit_character = WST_Fritz_Todt
+recruit_character = WST_Georgy_Zhukov
+recruit_character = WST_Tomoyuki_Yamashita
+recruit_character = WST_Heinz_Guderian
+recruit_character = WST_Ernst_Udet
+recruit_character = WST_Arthur_Harris
+recruit_character = WST_Wernher_von_Braun
+recruit_character = WST_Robert_Oppenheimer
+recruit_character = WST_Franz_Halder
+recruit_character = WST_Hajime_Sugiyama
+recruit_character = WST_Alan_Brooke
+recruit_character = WST_Ludwig_Beck
+recruit_character = WST_Hermann_Goring
+recruit_character = WST_Henry_Arnold
+recruit_character = WST_Charles_Portal
+recruit_character = WST_Tateo_Kato
+recruit_character = WST_Erwin_Rommel
+recruit_character = WST_Claude_Aukinleck
+recruit_character = WST_Ivan_Konev
+recruit_character = WST_Kimmy_Doolittle
+recruit_character = WST_Trafford_Leigh_Mallory
+recruit_character = WST_Dwight_D_Eisenhower
+recruit_character = WST_George_S_Patton
+recruit_character = WST_Bernard_Montgomery
+recruit_character = WST_Archibald_Wavell
+recruit_character = WST_Erich_von_Manstein
+recruit_character = WST_Shizuichi_Tanaka
+recruit_character = WST_Konstantin_Rokossovsky
+recruit_character = WST_courtney_hodges
+recruit_character = WST_yasuji_okamura
+recruit_character = WST_David_Lloyd_George
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+create_country_leader = {
+	name = "Wesley W. West"
+	desc = ""
+	picture = "leader_unknown.dds"
+	expire = "1965.1.1"
+	ideology = despotism
+	traits = {}
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+	interwar_artillery = 1
+	interwar_antitank = 1
+	support_weapons = 1
+	paratroopers = 1
+	marines = 1
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+	gwtank_chassis = 1
+	basic_light_tank_chassis = 1
+	basic_medium_tank_chassis  = 1
+	basic_heavy_tank_chassis = 1
+	armor_tech_1 = 1 
+	engine_tech_1 = 1
+	}
+}
+add_ideas = doctrine_spirit
+add_equipment_to_stockpile = {
+	type = train_equipment
+	amount = 100
+}
+add_equipment_to_stockpile = {
+	type = infantry_equipment
+	amount = 10000
+}
+add_equipment_to_stockpile = {
+	type = support_equipment
+	amount = 500
+}
+add_equipment_to_stockpile = {
+	type = artillery_equipment
+	amount = 1000
+}
+add_equipment_to_stockpile = {
+	type = motorized_equipment
+	amount = 500
+}
+create_equipment_variant = {
+	name = "Starter Fighters"
+	type = small_plane_airframe_1
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = light_mg_4x
+		engine_type_slot = engine_2_1x
+		special_type_slot_1 = self_sealing_fuel_tanks_small
+		special_type_slot_2 = armor_plate_small
+	}
+
+}
+add_equipment_to_stockpile = {
+	type = small_plane_airframe_1
+	amount = 400
+	variant_name = "Starter Fighters"
+}
+army_experience = 300
+air_experience = 300
+add_command_power = 20
+set_research_slots = 3
+set_variable = {
+    var = morale_east
+    value = 1250
+}
+set_variable = {
+    var = points_east
+    value = 20
+}
+set_variable = {
+    var = morale_west
+    value = 1250
+}
+set_variable = {
+    var = points_west
+    value = 20
+}

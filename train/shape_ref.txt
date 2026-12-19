@@ -1,0 +1,14 @@
+graph['edge_index']          (2, 1926) torch.int64
+graph['static_edge']         (1926, 5) torch.float32
+graph['static_node']         (384, 13) torch.float32
+graph['neighbor_table']      (384, 9) torch.int64
+graph['neighbor_edge']       (384, 9) torch.int64
+graph['province_ids']        (384,) torch.int64
+obs['node']                  (384, 21) torch.float32
+obs['edge']                  (1926, 5) torch.float32
+obs['division']              (48, 22) torch.float32
+obs['division_loc']          (48,) torch.int64
+obs['division_target']       (48,) torch.int64
+obs['action_mask']           (48, 12) torch.bool
+obs['global']                (7,) torch.float32
+action                       (48,) torch.int64 -> [5, 5, 4, 3, 6, 5, 5, 5, 6, 5, 3, 5, 4, 6, 4, 4, 6, 3, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
