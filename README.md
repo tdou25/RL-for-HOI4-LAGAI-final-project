@@ -1,5 +1,7 @@
 # Quickstart: HOI4 micro simulator
 
+A written report for this project is included in this repo: ```LAGAI_final_paper```
+
 A two-player simulator of HOI4 land combat on the 1v1 mod map, for training RL agents. Its observations are NumPy arrays laid out as a graph, for graph neural networks. For how the mechanics work and which numbers are assumptions, see [src/SIMULATOR.md](src/SIMULATOR.md).
 
 ## Requirements
